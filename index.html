@@ -31,6 +31,32 @@ p {
 color: #9ca3af;
 }
 
+.title-glow {
+background: linear-gradient(
+  90deg,
+  #fff7ad,
+  #ffd166,
+  #ff5fa2,
+  #ff3d81,
+  #8b5cf6,
+  #38bdf8,
+  #fff7ad
+);
+background-size: 300% auto;
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+animation: titleMove 3s linear infinite;
+filter: drop-shadow(0 0 12px rgba(255, 95, 162, 0.65))
+        drop-shadow(0 0 24px rgba(56, 189, 248, 0.35));
+}
+
+@keyframes titleMove {
+to {
+background-position: 300% center;
+}
+}
+
 .rainbow-text {
 background: linear-gradient(
   90deg,
@@ -104,7 +130,7 @@ margin: 0 auto;
 </head>
 <body>
 <div class="box">
-<h1>咔咔咔新年快乐小宝宝</h1>
+<h1 class="title-glow">咔咔咔新年快乐小宝宝</h1>
 
 <p class="story rainbow-text">介一年来发生了吼多事，开心难过等待期待…冷静下来才能想清楚捏。新年的话尽量吃好睡好烦恼少压力少叭，我们也杜绝亿点吵吵，希望都好好的，闹别扭尊嘟很報受但嘻庆幸有泥爱我。双排玫嚎回忆氮耷等不及了。</p>
 
