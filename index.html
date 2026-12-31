@@ -1,93 +1,119 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>我的网站</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, "Microsoft YaHei", sans-serif;
-      background: #111827;
-      color: white;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的网站</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, "Microsoft YaHei", sans-serif;
+background: #111827;
+color: white;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+}
 
-    .box {
-      text-align: center;
-      width: 100%;
-      padding: 40px 20px;
-    }
+.box {
+text-align: center;
+width: 100%;
+padding: 40px 20px;
+}
 
-    h1 {
-      font-size: 48px;
-      margin-bottom: 10px;
-    }
+h1 {
+font-size: 48px;
+margin-bottom: 10px;
+}
 
-    p {
-      color: #9ca3af;
-    }
+p {
+color: #9ca3af;
+}
 
-    .gallery {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-      margin-top: 40px;
-    }
+.gallery {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+margin-top: 40px;
+}
 
-    .gallery img {
-      width: 280px;
-      max-width: 90%;
-      border-radius: 16px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-    }
-  </style>
+.gallery img {
+width: 280px;
+max-width: 90%;
+border-radius: 16px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.gallery img.vertical {
+width: auto;
+height: 520px;
+max-width: 90%;
+object-fit: contain;
+flex-basis: 100%;
+margin: 0 auto;
+}
+</style>
 </head>
 <body>
-  <div class="box">
-    <h1>新年快乐小宝宝</h1>
-    <p>一年来发生了吼多事，开心难过等待期待…冷静下来才能想清楚捏。新年的话尽量吃好睡好烦恼少压力少叭，我们也杜绝亿点吵吵，希望都好好的，闹别扭尊嘟很報受但嘻庆幸有泥爱我。嗯不造说咩，今年有你，依旧以幸福结尾。爱泥爱泥爱泥！！</p>
-    <p>♡(ˊᗜˋ*)</p>
+<div class="box">
+<h1>新年快乐小宝宝</h1>
+<p>今年有你 依旧以幸福结尾</p>
+<p>♡(ˊᗜˋ*)</p>
 
-    <div class="gallery" id="gallery">
-      <img src="images/one.jpg.png" alt="图片1">
-      <img src="images/two.jpg" alt="图片2">
-      <img src="images/3.png" alt="图片3">
-      <img src="images/4.png" alt="图片4">
-      <img src="images/5.png" alt="图片5">
-      <img src="images/6.png" alt="图片6">
-      <img src="images/7.png" alt="图片7">
-      <img src="images/8.png" alt="图片8">
-      <img src="images/9.png" alt="图片9">
-      <img src="images/10.png" alt="图片10">
-      <img src="images/11.png" alt="图片11">
-      <img src="images/12.png" alt="图片12">
-      <img src="images/13.png" alt="图片13">
-      <img src="images/14.png" alt="图片14">
-      <img src="images/15.png" alt="图片15">
-      <img src="images/16.png" alt="图片16">
-      <img src="images/17.png" alt="图片17">
-      <img src="images/18.png" alt="图片18">
-      <img src="images/19.png" alt="图片19">
-      <img src="images/20.png" alt="图片20">
-    </div>
-  </div>
+<div class="gallery" id="gallery">
+<img src="images/one.jpg.png" alt="图片1">
+<img src="images/two.jpg" alt="图片2">
+<img src="images/3.png" alt="图片3">
+<img src="images/4.png" alt="图片4">
+<img src="images/5.png" alt="图片5">
+<img src="images/6.png" alt="图片6">
+<img src="images/7.png" alt="图片7">
+<img src="images/8.png" alt="图片8">
+<img src="images/9.png" alt="图片9">
+<img src="images/10.png" alt="图片10">
+<img src="images/11.png" alt="图片11">
+<img src="images/12.png" alt="图片12">
+<img src="images/13.png" alt="图片13">
+<img src="images/14.png" alt="图片14">
+<img src="images/15.png" alt="图片15">
+<img src="images/16.png" alt="图片16">
+<img src="images/17.png" alt="图片17">
+<img src="images/18.png" alt="图片18">
+<img src="images/19.png" alt="图片19">
+<img src="images/20.png" alt="图片20">
+</div>
+</div>
 
-  <script>
-    const gallery = document.getElementById("gallery");
+<script>
+const gallery = document.getElementById("gallery");
 
-    for (let i = 21; i <= 74; i++) {
-      const img = document.createElement("img");
-      img.src = `images/${i}.png`;
-      img.alt = `图片${i}`;
-      img.loading = "lazy";
-      gallery.appendChild(img);
-    }
-  </script>
-  <img src="images/75.jpg" alt="图片75">
+// 这些图片是 jpg 格式
+const jpgImages = [21, 46, 47, 48, 49, 50, 54, 62, 73, 75];
+
+function createImage(number, isVertical) {
+  const img = document.createElement("img");
+  const isJpg = jpgImages.includes(number);
+
+  img.src = `images/${number}.${isJpg ? "jpg" : "png"}`;
+  img.alt = `图片${number}`;
+  img.loading = "lazy";
+
+  if (isVertical) {
+    img.className = "vertical";
+  }
+
+  gallery.appendChild(img);
+}
+
+// 21 到 74
+for (let i = 21; i <= 74; i++) {
+  createImage(i, false);
+}
+
+// 第 75 张单独一行，并且是竖屏
+createImage(75, true);
+</script>
 </body>
 </html>
