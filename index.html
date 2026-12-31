@@ -1,4 +1,3 @@
-```
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -32,9 +31,41 @@ p {
 color: #9ca3af;
 }
 
+.flower-text {
+font-family: "STXingkai", "华文行楷", "KaiTi", "楷体", cursive;
+font-size: 24px;
+line-height: 1.9;
+color: #d8d8d8;
+}
+
 .love {
-font-size: 28px;
-margin: 8px 0;
+font-size: 30px;
+margin: 10px 0;
+font-family: "STXingkai", "华文行楷", "KaiTi", "楷体", cursive;
+}
+
+.rainbow {
+background: linear-gradient(
+  90deg,
+  #ff5f6d,
+  #ffc371,
+  #f9f871,
+  #6ee7b7,
+  #60a5fa,
+  #c084fc,
+  #ff5f6d
+);
+background-size: 300% auto;
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+animation: rainbowMove 4s linear infinite;
+}
+
+@keyframes rainbowMove {
+to {
+background-position: 300% center;
+}
 }
 
 .complaint {
@@ -71,9 +102,13 @@ margin: 0 auto;
 <body>
 <div class="box">
 <h1>咔咔咔新年快乐小宝宝</h1>
-<p>介一年来发生了吼多事，开心难过等待期待…冷静下来才能想清楚捏。新年的话尽量吃好睡好烦恼少压力少叭，我们也杜绝亿点吵吵，希望都好好的，闹别扭尊嘟很報受但嘻庆幸有泥爱我。双排玫嚎回忆氮耷等不及了。</p>
-<p>今年有你，依旧以幸福结尾。</p>
-<p class="love">爱泥爱泥爱泥！！♡(ˊᗜˋ*)</p>
+
+<p class="flower-text">介一年来发生了吼多事，开心难过等待期待…冷静下来才能想清楚捏。新年的话尽量吃好睡好烦恼少压力少叭，我们也杜绝亿点吵吵，希望都好好的，闹别扭尊嘟很報受但嘻庆幸有泥爱我。双排玫嚎回忆氮耷等不及了。</p>
+
+<p class="flower-text">今年有你，依旧以幸福结尾。</p>
+
+<p class="love rainbow">爱泥爱泥爱泥！！♡(ˊᗜˋ*)</p>
+
 <p class="complaint">ps：实验真烦，老师也烦</p>
 
 <div class="gallery" id="gallery">
@@ -131,23 +166,3 @@ createImage(76, true);
 </script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
