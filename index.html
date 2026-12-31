@@ -1,4 +1,4 @@
-<!DOCTYPE html><!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
@@ -51,8 +51,9 @@
   <div class="box">
     <h1>新年快乐小宝宝</h1>
     <p>今年有你 依旧以幸福结尾</p>
-    <p>     ♡(ˊᗜˋ*)</p>
-    <div class="gallery">
+    <p>♡(ˊᗜˋ*)</p>
+
+    <div class="gallery" id="gallery">
       <img src="images/one.jpg.png" alt="图片1">
       <img src="images/two.jpg" alt="图片2">
       <img src="images/3.png" alt="图片3">
@@ -73,19 +74,19 @@
       <img src="images/18.png" alt="图片18">
       <img src="images/19.png" alt="图片19">
       <img src="images/20.png" alt="图片20">
-   <script>
-       const gallery = document.getElementById("gallery");
-
-       for (let i = 21; i <= 75; i++) {
-         const img = document.createElement("img");
-         img.src = `images/${i}.png`;
-         img.alt = `图片${i}`;
-         img.loading = "lazy";
-         gallery.appendChild(img);
-       }
-     </script>
-      
     </div>
   </div>
+
+  <script>
+    const gallery = document.getElementById("gallery");
+
+    for (let i = 21; i <= 75; i++) {
+      const img = document.createElement("img");
+      img.src = `images/${i}.png`;
+      img.alt = `图片${i}`;
+      img.loading = "lazy";
+      gallery.appendChild(img);
+    }
+  </script>
 </body>
 </html>
